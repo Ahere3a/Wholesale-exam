@@ -10,3 +10,5 @@ def apply_pca(data, n_components=2):
     explained_variance = pca.explained_variance_ratio_
     
     return transformed_data, explained_variance
+
+#now, can you see it???
